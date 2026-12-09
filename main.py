@@ -29,6 +29,8 @@ def validate(line):
         raise ValueError("entry must be one line")
     if not line.strip():
         raise ValueError("entry must not be only white space")
+    if line != line.strip():
+        raise ValueError("entry must carry no padding white space")
     if not 1 <= len(line) <= MAX_CHARS:
         raise ValueError("entry must be 1 to 200 characters")
     line.encode("utf-8")
