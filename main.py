@@ -4,8 +4,8 @@ Writes one line, at most 200 characters, to /output/entry.txt:
 a description of one particular cat through its looks, habits
 and crimes. One torn ear and a white chin; a toy mouse found
 drowned in the water bowl every night; the bedside glass drunk
-from instead; and a wet-pawed 4:40 chest-sit to confirm the
-owner noticed.
+from instead; and a wet-pawed 4:40 chest-sit to check the
+owner noticed the body.
 """
 
 import os
